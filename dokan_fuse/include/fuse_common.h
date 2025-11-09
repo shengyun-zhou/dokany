@@ -82,8 +82,9 @@ struct fuse_file_info {
 	uint64_t lock_owner;
 
 #ifdef _WIN32
-    /** Win32-specific access mode. Available in open() and release() */
+    /** Win32-specific access and share mode. Available in open() and release() */
     uint32_t win_access_mode;
+    uint32_t win_share_mode;
 #endif
 };
 
